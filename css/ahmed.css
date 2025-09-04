@@ -1,0 +1,23 @@
+.yasser{
+    width: fit-content;
+    height: 200px;
+    background-color: black;
+    border: 2px solid;
+}
+.items1{
+    background-color:black;
+    height: 65px;
+}
+.items2{
+    background-color:white;
+    height: 65px;
+}
+.items3{
+    background-color:green;
+    height: 65px;
+}
+.items4{
+   border-top: 75px solid ;
+   border-bottom: 75px solid;
+   border-left: 100px solid red;
+}
